@@ -1,3 +1,41 @@
+## Dataset Setup
+
+The dataset is not included in this repository because of its size.
+You may find the used dataset [here](https://www.kaggle.com/datasets/mkstar1/animal-dataset-with-15-classes-of-animals).
+
+### Folder Structure
+
+The project should be organized as follows:
+
+```text
+Project/
+├── data/
+│   ├── train/
+│   │   ├── animal_class_1/
+│   │   ├── animal_class_2/
+│   │   └── ... (15 classes)
+│   ├── validation/
+│   │   ├── animal_class_1/
+│   │   ├── animal_class_2/
+│   │   └── ... (15 classes)
+│   └── test/
+│       ├── animal_class_1/
+│       ├── animal_class_2/
+│       └── ... (15 classes)
+├── metrics/
+├── train.py
+├── test.py
+├── best_resnet18.pt
+└── README.md
+```
+### Dataset Requirements
+
+- The `train`, `val`, and `test` folders must contain the same 15 animal class folders.
+- Each class folder should contain images of the corresponding animal.
+- Images must be correctly labelled and organized.
+- Class folder names must match across all three datasets.
+- The dataset must be placed inside the project root directory.
+
 ## 1. Setup the Virtual Environment
 
 Run the following commands from the project root directory:
