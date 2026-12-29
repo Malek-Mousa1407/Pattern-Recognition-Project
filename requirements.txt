@@ -3,3 +3,4 @@ torchvision
 scikit-learn
 matplotlib
 pillow
+gradio>=4.40
